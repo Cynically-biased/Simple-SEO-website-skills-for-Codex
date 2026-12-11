@@ -5,6 +5,20 @@ description: >-
 ---
 
 
+## Mandatory no-duplicate-testing execution policy
+
+Read and apply root `NO_DUPLICATE_TESTING_POLICY.md` before any tests or
+verification that might execute tests. Share the same within-workflow evidence
+ledger with other skills; **do not launch a test already run for an identical
+verified code/config/environment state**. Reuse its actual PASS, FAIL or BLOCKED
+outcome and identify it as REUSED. Failed/blocked tests are not retried
+automatically. Rerun a focused affected test only after relevant changes, an
+explicit fresh-rerun request or another documented reason required for
+correctness/security. Do not duplicate AI source scans when valid findings are
+already available. If no trustworthy evidence survives a new session, state
+that clearly instead of inventing a cache hit. Read-only/report commands never
+write project ledger files; do not auto-create infrastructure or install tools.
+
 ## Shared architecture consistency — mandatory
 
 For PHP website projects, **read root `WEBSITE_ARCHITECTURE.md` before applying this skill** to site structure, PHP pages, partials, handlers, naming, Tailwind assets, routing, integrations or relevant tests. Use the original reference documents under `references/original-template/` as supporting details. **This contract overrides conflicting archived examples** (old PHP 7.4, custom CSS, `@apply`, old handler filenames, dynamic PHP sitemaps, generic page layouts). Preserve the current project's architecture for unrelated work; no automatic migrations. Check relevant generated or assessed results against this contract and disclose unresolved conflicts or unavailable verification. This requirement applies to audit/report skills too; report commands remain read-only and change no files.
@@ -18,3 +32,5 @@ Derive release criteria from actual project scope, risk and target hosting. Revi
 ## Architecture-specific responsibility
 
 Verify released artifact maintains the canonical page/partial contract, static sitemap, private resource protection and relevant integration prerequisites; mark unverifiable hosting checks as UNVERIFIED.
+
+**Release evidence:** First reuse matching executed test results from the current workflow or verifiable existing artifacts. Only run still-required tests for missing or stale evidence if authorized; never blindly rerun the full suite. Clearly mark reused, unverified and newly executed checks. Critical release changes can invalidate prior evidence.

@@ -22,6 +22,17 @@
   brand requirements and requested scope. Necessary redesign work takes priority
   over minimal diffs and usage savings. Technical standards remain mandatory.
 
+## Mandatory duplicate-test prevention (V4)
+
+Read `NO_DUPLICATE_TESTING_POLICY.md` before running any test in development,
+testing, security or release checks. Execute each equivalent test **once per
+verified unchanged state** within a workflow. Reuse trusted outcomes across
+skills; no automatic retries on failures or blockers. Invalidate affected
+evidence on material code/test/dependency/config/environment changes.
+Do not treat reuse as a newly executed test. Read-only commands must not write
+cache or ledger artifacts into the project. Cross-session reuse requires
+verifiable existing evidence; never assume it exists.
+
 ## Mandatory architecture contract — read before PHP work
 
 **REQUIRED:** Before creating, reviewing, testing or editing any PHP website structure, page, partial, handler, enum, data array, JS/CSS integration or related routes, read root `WEBSITE_ARCHITECTURE.md`. It is the single canonical architecture and code-writing contract across all skills. The five original user-supplied documents are retained verbatim under `references/original-template/`; use their specific guidance where not superseded. Do not treat archived skill reference examples as authorization to change structure. On existing projects, do not auto-migrate. When necessary read these references directly (do not assume their content is loaded merely because it is linked). All relevant skills must explicitly enforce this contract.
@@ -95,6 +106,7 @@
 
 ## Detailed references (read only when relevant)
 
+- `NO_DUPLICATE_TESTING_POLICY.md`: one test execution per verified unchanged state; shared ledger and safe reuse.
 - `WEBSITE_ARCHITECTURE.md`: original-template-aligned mandatory conventions.
 - `references/original-template/`: unchanged uploaded original documentation.
 - `CONTENT_ARCHITECTURE.md`: PHP arrays, enums, handlers and components.

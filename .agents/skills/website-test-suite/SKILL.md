@@ -5,6 +5,20 @@ description: >-
 ---
 
 
+## Mandatory no-duplicate-testing execution policy
+
+Read and apply root `NO_DUPLICATE_TESTING_POLICY.md` before any tests or
+verification that might execute tests. Share the same within-workflow evidence
+ledger with other skills; **do not launch a test already run for an identical
+verified code/config/environment state**. Reuse its actual PASS, FAIL or BLOCKED
+outcome and identify it as REUSED. Failed/blocked tests are not retried
+automatically. Rerun a focused affected test only after relevant changes, an
+explicit fresh-rerun request or another documented reason required for
+correctness/security. Do not duplicate AI source scans when valid findings are
+already available. If no trustworthy evidence survives a new session, state
+that clearly instead of inventing a cache hit. Read-only/report commands never
+write project ledger files; do not auto-create infrastructure or install tools.
+
 ## Shared architecture consistency — mandatory
 
 For PHP website projects, **read root `WEBSITE_ARCHITECTURE.md` before applying this skill** to site structure, PHP pages, partials, handlers, naming, Tailwind assets, routing, integrations or relevant tests. Use the original reference documents under `references/original-template/` as supporting details. **This contract overrides conflicting archived examples** (old PHP 7.4, custom CSS, `@apply`, old handler filenames, dynamic PHP sitemaps, generic page layouts). Preserve the current project's architecture for unrelated work; no automatic migrations. Check relevant generated or assessed results against this contract and disclose unresolved conflicts or unavailable verification. This requirement applies to audit/report skills too; report commands remain read-only and change no files.
@@ -18,3 +32,5 @@ Perform stages of website-test-plan, website-test-create, website-test-run and w
 ## Architecture-specific responsibility
 
 Plan/create/run/report against actual architecture and relevant template conventions; no application-source edits or automatic structure migration.
+
+**Orchestration rule:** Plan, create, run and report share one execution ledger. The report stage never re-executes tests just run by the run stage. Test creation invalidates only relevant prior results. A full requested suite runs each selected test once in its resulting state; it is not automatically repeated at completion.

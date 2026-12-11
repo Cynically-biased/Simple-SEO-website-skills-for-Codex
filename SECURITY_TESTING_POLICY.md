@@ -1,4 +1,7 @@
 # Adaptive security and intelligent testing V2
+
+**Execution deduplication:** Before any test execution, apply root `NO_DUPLICATE_TESTING_POLICY.md`. It takes precedence over any older recommendation to rerun automatically. Reuse trusted outcomes only when the full test/environment identity matches; do not retry failed tests without a justified new state or explicit user request.
+
 This policy augments root AGENTS.md and supersedes older conflicting test/tool instructions. It is not a certification or guarantee against breaches.
 
 ## Discovery and applicability
