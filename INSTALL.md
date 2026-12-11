@@ -1,3 +1,18 @@
+> **V5 dual platform:** This archive supports **Codex and Claude Code**. Follow the platform-specific instructions below; the rest of the original installation documentation remains available.
+
+## Install for BOTH Codex and Claude Code (Windows PowerShell)
+
+1. Extract the ZIP to the root of your website repository, preserving `.agents/skills/`, `.claude/skills/`, `AGENTS.md`, `CLAUDE.md` and the policy/reference files. Merge any existing project `AGENTS.md` and `CLAUDE.md` carefully; do not replace unrelated custom instructions.
+2. In PowerShell, navigate to your repository: `cd "C:\path\to\your-website"`.
+3. Check both installations: `Test-Path .agents/skills/website-workflow/SKILL.md` and `Test-Path .claude/skills/website-workflow/SKILL.md`. Both should return `True`.
+4. Start `codex` and invoke `$website-workflow`, or start `claude` and invoke `/website-workflow`. The two programs are separate; skills do not install either CLI.
+5. For testing, use `$website-test-suite` in Codex or `/website-test-suite` in Claude. Reuse valid evidence under `NO_DUPLICATE_TESTING_POLICY.md`; do not run both just to duplicate the result.
+6. Optional Graphify requires separate installation/registration for the relevant platform. Website skills work without Graphify.
+
+See `CLAUDE_CODEX_COMPATIBILITY.md` for platform differences.
+
+---
+
 > **Template Alignment & Architecture Consistency Update**
 > All 19 skills now refer to `WEBSITE_ARCHITECTURE.md`. The original supplied template files are preserved under `references/original-template/`. Later approved security, testing, Tailwind and naming conventions remain in force. Existing sites are not automatically migrated.
 

@@ -1,3 +1,7 @@
+# Website Skills V5 — Codex + Claude Code
+
+**One skills package, two compatible entry points:** Codex uses `.agents/skills` and `$skill-name`; Claude Code uses `.claude/skills` and `/skill-name`. Both follow the same root architecture, security and no-duplicate-testing rules. The 19 skill behaviors from V4 are preserved. See `CLAUDE_CODEX_COMPATIBILITY.md` and `INSTALL.md`.
+
 > **Template Alignment & Architecture Consistency Update**
 > All 19 skills now refer to `WEBSITE_ARCHITECTURE.md`. The original supplied template files are preserved under `references/original-template/`. Later approved security, testing, Tailwind and naming conventions remain in force. Existing sites are not automatically migrated.
 

@@ -1,4 +1,4 @@
-# Codex project rules — concise entry point
+# Website development rules — shared by Codex and Claude Code
 
 ## Quality-first execution
 

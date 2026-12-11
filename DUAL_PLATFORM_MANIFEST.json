@@ -1,0 +1,120 @@
+{
+  "version": "V5",
+  "skill_count": 19,
+  "skills": [
+    {
+      "name": "php-website-development",
+      "codex": ".agents/skills/php-website-development/SKILL.md",
+      "claude": ".claude/skills/php-website-development/SKILL.md",
+      "manual_only_claude": false
+    },
+    {
+      "name": "website-cleanup-report",
+      "codex": ".agents/skills/website-cleanup-report/SKILL.md",
+      "claude": ".claude/skills/website-cleanup-report/SKILL.md",
+      "manual_only_claude": true
+    },
+    {
+      "name": "website-creative-design",
+      "codex": ".agents/skills/website-creative-design/SKILL.md",
+      "claude": ".claude/skills/website-creative-design/SKILL.md",
+      "manual_only_claude": false
+    },
+    {
+      "name": "website-format-code",
+      "codex": ".agents/skills/website-format-code/SKILL.md",
+      "claude": ".claude/skills/website-format-code/SKILL.md",
+      "manual_only_claude": true
+    },
+    {
+      "name": "website-integrations-seo",
+      "codex": ".agents/skills/website-integrations-seo/SKILL.md",
+      "claude": ".claude/skills/website-integrations-seo/SKILL.md",
+      "manual_only_claude": false
+    },
+    {
+      "name": "website-integrity-report",
+      "codex": ".agents/skills/website-integrity-report/SKILL.md",
+      "claude": ".claude/skills/website-integrity-report/SKILL.md",
+      "manual_only_claude": true
+    },
+    {
+      "name": "website-naming-fix",
+      "codex": ".agents/skills/website-naming-fix/SKILL.md",
+      "claude": ".claude/skills/website-naming-fix/SKILL.md",
+      "manual_only_claude": true
+    },
+    {
+      "name": "website-release-check",
+      "codex": ".agents/skills/website-release-check/SKILL.md",
+      "claude": ".claude/skills/website-release-check/SKILL.md",
+      "manual_only_claude": true
+    },
+    {
+      "name": "website-security-report",
+      "codex": ".agents/skills/website-security-report/SKILL.md",
+      "claude": ".claude/skills/website-security-report/SKILL.md",
+      "manual_only_claude": true
+    },
+    {
+      "name": "website-security-test",
+      "codex": ".agents/skills/website-security-test/SKILL.md",
+      "claude": ".claude/skills/website-security-test/SKILL.md",
+      "manual_only_claude": true
+    },
+    {
+      "name": "website-seo-report",
+      "codex": ".agents/skills/website-seo-report/SKILL.md",
+      "claude": ".claude/skills/website-seo-report/SKILL.md",
+      "manual_only_claude": true
+    },
+    {
+      "name": "website-structure-report",
+      "codex": ".agents/skills/website-structure-report/SKILL.md",
+      "claude": ".claude/skills/website-structure-report/SKILL.md",
+      "manual_only_claude": true
+    },
+    {
+      "name": "website-test-create",
+      "codex": ".agents/skills/website-test-create/SKILL.md",
+      "claude": ".claude/skills/website-test-create/SKILL.md",
+      "manual_only_claude": true
+    },
+    {
+      "name": "website-test-plan",
+      "codex": ".agents/skills/website-test-plan/SKILL.md",
+      "claude": ".claude/skills/website-test-plan/SKILL.md",
+      "manual_only_claude": true
+    },
+    {
+      "name": "website-test-report",
+      "codex": ".agents/skills/website-test-report/SKILL.md",
+      "claude": ".claude/skills/website-test-report/SKILL.md",
+      "manual_only_claude": true
+    },
+    {
+      "name": "website-test-run",
+      "codex": ".agents/skills/website-test-run/SKILL.md",
+      "claude": ".claude/skills/website-test-run/SKILL.md",
+      "manual_only_claude": true
+    },
+    {
+      "name": "website-test-suite",
+      "codex": ".agents/skills/website-test-suite/SKILL.md",
+      "claude": ".claude/skills/website-test-suite/SKILL.md",
+      "manual_only_claude": true
+    },
+    {
+      "name": "website-testing-aftercare",
+      "codex": ".agents/skills/website-testing-aftercare/SKILL.md",
+      "claude": ".claude/skills/website-testing-aftercare/SKILL.md",
+      "manual_only_claude": false
+    },
+    {
+      "name": "website-workflow",
+      "codex": ".agents/skills/website-workflow/SKILL.md",
+      "claude": ".claude/skills/website-workflow/SKILL.md",
+      "manual_only_claude": false
+    }
+  ]
+}
